@@ -1,0 +1,56 @@
+{
+  "summary": {
+    "infoCount": 5,
+    "warnCount": 0,
+    "errorCount": 0
+  },
+  "diagnostics": [
+    {
+      "code": "SITE_ORIGIN_MISSING",
+      "level": "info",
+      "message": "Website cmk0ihb5t00pmio6wz5akfo85 does not provide an import origin; asset URLs will remain unchanged.",
+      "context": {
+        "websiteId": "cmk0ihb5t00pmio6wz5akfo85"
+      }
+    },
+    {
+      "code": "DESIGN_SYSTEM_NEW_FORMAT",
+      "level": "info",
+      "message": "Using simplified shadcn-based design system format.",
+      "context": {
+        "detectedCount": 5,
+        "confidence": 0.2
+      }
+    },
+    {
+      "code": "DESIGN_SYSTEM_FONT_FALLBACK",
+      "level": "info",
+      "message": "Promoted body font stack to use available fonts (system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif).",
+      "context": {
+        "target": "body",
+        "originalStack": "museo-sans",
+        "normalizedStack": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif"
+      }
+    },
+    {
+      "code": "DESIGN_SYSTEM_FONT_FALLBACK",
+      "level": "info",
+      "message": "Promoted heading font stack to use available fonts (system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif).",
+      "context": {
+        "target": "heading",
+        "originalStack": "museo-sans",
+        "normalizedStack": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif"
+      }
+    },
+    {
+      "code": "DESIGN_SYSTEM_FONT_FALLBACK",
+      "level": "info",
+      "message": "Promoted ui font stack to use available fonts (system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif).",
+      "context": {
+        "target": "ui",
+        "originalStack": "museo-sans",
+        "normalizedStack": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif"
+      }
+    }
+  ]
+}

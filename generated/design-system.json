@@ -1,0 +1,351 @@
+{
+  "generatedAt": "2026-01-05T05:05:01.223Z",
+  "tokens": {
+    "spacing": {
+      "scale": [
+        {
+          "name": "md",
+          "unit": "px",
+          "value": 5
+        },
+        {
+          "name": "md",
+          "unit": "px",
+          "value": 6
+        },
+        {
+          "name": "md",
+          "unit": "px",
+          "value": 8
+        },
+        {
+          "name": "lg",
+          "unit": "px",
+          "value": 9
+        },
+        {
+          "name": "lg",
+          "unit": "px",
+          "value": 10
+        },
+        {
+          "name": "lg",
+          "unit": "px",
+          "value": 12
+        },
+        {
+          "name": "lg",
+          "unit": "px",
+          "value": 15
+        },
+        {
+          "name": "xl",
+          "unit": "px",
+          "value": 18
+        },
+        {
+          "name": "xl",
+          "unit": "px",
+          "value": 20
+        },
+        {
+          "name": "xl",
+          "unit": "px",
+          "value": 24
+        },
+        {
+          "name": "3xl",
+          "unit": "px",
+          "value": 40
+        },
+        {
+          "name": "4xl",
+          "unit": "px",
+          "value": 55
+        }
+      ],
+      "baseUnitPx": 15
+    },
+    "variables": {
+      "--card": "0 0% 100%",
+      "--ring": "206 44.2% 20.4%",
+      "--input": "240 5.9% 90%",
+      "--muted": "240 4.8% 95.9%",
+      "--accent": "240 4.8% 95.9%",
+      "--border": "240 5.9% 90%",
+      "--radius": "0.5rem",
+      "--chart-1": "12 76% 61%",
+      "--chart-2": "173 58% 39%",
+      "--chart-3": "197 37% 24%",
+      "--chart-4": "43 74% 66%",
+      "--chart-5": "27 87% 67%",
+      "--popover": "0 0% 100%",
+      "--primary": "206 44.2% 20.4%",
+      "--secondary": "208 56.2% 52.5%",
+      "--background": "0 0% 100%",
+      "--foreground": "240 10% 3.9%",
+      "--destructive": "0 84.2% 60.2%",
+      "--card-foreground": "240 10% 3.9%",
+      "--muted-foreground": "240 3.8% 46.1%",
+      "--accent-foreground": "240 5.9% 10%",
+      "--popover-foreground": "240 10% 3.9%",
+      "--primary-foreground": "0 0% 98%",
+      "--secondary-foreground": "0 0% 98%",
+      "--destructive-foreground": "0 0% 98%"
+    },
+    "extraction": {
+      "source": "mixed",
+      "timestamp": "2026-01-05T02:01:36.454Z",
+      "confidence": 0.2,
+      "defaultCount": 20,
+      "detectedCount": 5
+    },
+    "typography": {
+      "ui": [
+        {
+          "role": "ui",
+          "fontSize": "13px",
+          "fontStack": "museo-sans, Verdana, sans-serif",
+          "fontFamily": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "fontWeight": "300",
+          "lineHeight": "18.57px"
+        },
+        {
+          "role": "ui",
+          "fontSize": "13px",
+          "fontStack": "museo-sans, Verdana, sans-serif",
+          "fontFamily": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "fontWeight": "500"
+        },
+        {
+          "role": "ui",
+          "fontSize": "13px",
+          "fontStack": "museo-sans, Verdana, sans-serif",
+          "fontFamily": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "fontWeight": "300",
+          "lineHeight": "23px"
+        },
+        {
+          "role": "ui",
+          "fontSize": "16px",
+          "fontStack": "museo-sans, Verdana, sans-serif",
+          "fontFamily": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "fontWeight": "400",
+          "lineHeight": "22.86px"
+        },
+        {
+          "role": "ui",
+          "fontSize": "16px",
+          "fontStack": "museo-sans, Verdana, sans-serif",
+          "fontFamily": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "fontWeight": "300",
+          "lineHeight": "22.86px"
+        }
+      ],
+      "body": [
+        {
+          "role": "body",
+          "fontSize": "13px",
+          "fontStack": "museo-sans, Verdana, sans-serif",
+          "fontFamily": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "fontWeight": "300",
+          "lineHeight": "18.57px"
+        },
+        {
+          "role": "body",
+          "fontSize": "13px",
+          "fontStack": "museo-sans, Verdana, sans-serif",
+          "fontFamily": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "fontWeight": "300",
+          "lineHeight": "23px"
+        },
+        {
+          "role": "body",
+          "fontSize": "13px",
+          "fontStack": "museo-sans, Verdana, sans-serif",
+          "fontFamily": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "fontWeight": "500"
+        },
+        {
+          "role": "body",
+          "fontSize": "17px",
+          "fontStack": "museo-sans, Verdana, sans-serif",
+          "fontFamily": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "fontWeight": "700",
+          "lineHeight": "18px"
+        },
+        {
+          "role": "body",
+          "fontSize": "17px",
+          "fontStack": "museo-sans, Verdana, sans-serif",
+          "fontFamily": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "fontWeight": "300",
+          "lineHeight": "20px"
+        },
+        {
+          "role": "body",
+          "fontSize": "17px",
+          "fontStack": "museo-sans, Verdana, sans-serif",
+          "fontFamily": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "fontWeight": "700",
+          "lineHeight": "12px"
+        }
+      ],
+      "heading": [
+        {
+          "role": "heading",
+          "fontSize": "32px",
+          "fontStack": "museo-sans, Verdana, sans-serif",
+          "fontFamily": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "fontWeight": "400",
+          "lineHeight": "36px"
+        },
+        {
+          "role": "heading",
+          "fontSize": "32px",
+          "fontStack": "museo-sans, Verdana, sans-serif",
+          "fontFamily": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "fontWeight": "400",
+          "lineHeight": "35.2px"
+        },
+        {
+          "role": "heading",
+          "fontSize": "27px",
+          "fontStack": "museo-sans, Arial, elvetica, sans-serif",
+          "fontFamily": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "fontWeight": "700",
+          "lineHeight": "29.7px"
+        },
+        {
+          "role": "heading",
+          "fontSize": "24px",
+          "fontStack": "museo-sans, Arial, elvetica, sans-serif",
+          "fontFamily": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "fontWeight": "700",
+          "lineHeight": "26.4px"
+        },
+        {
+          "role": "heading",
+          "fontSize": "20px",
+          "fontStack": "museo-sans, Verdana, sans-serif",
+          "fontFamily": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "fontWeight": "700",
+          "lineHeight": "28.57px"
+        },
+        {
+          "role": "heading",
+          "fontSize": "20px",
+          "fontStack": "museo-sans, Arial, elvetica, sans-serif",
+          "fontFamily": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "fontWeight": "700",
+          "lineHeight": "22px"
+        },
+        {
+          "role": "heading",
+          "fontSize": "16px",
+          "fontStack": "museo-sans, Arial, elvetica, sans-serif",
+          "fontFamily": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "fontWeight": "700",
+          "lineHeight": "17.6px"
+        }
+      ]
+    },
+    "darkVariables": {
+      "--card": "240 10% 3.9%",
+      "--ring": "206 44.2% 20.4%",
+      "--input": "240 3.7% 15.9%",
+      "--muted": "240 3.7% 15.9%",
+      "--accent": "240 3.7% 15.9%",
+      "--border": "240 3.7% 15.9%",
+      "--chart-1": "220 70% 50%",
+      "--chart-2": "160 60% 45%",
+      "--chart-3": "30 80% 55%",
+      "--chart-4": "280 65% 60%",
+      "--chart-5": "340 75% 55%",
+      "--popover": "240 10% 3.9%",
+      "--primary": "206 44.2% 20.4%",
+      "--secondary": "208 56.2% 52.5%",
+      "--background": "240 10% 3.9%",
+      "--foreground": "0 0% 98%",
+      "--destructive": "0 62.8% 30.6%",
+      "--card-foreground": "0 0% 98%",
+      "--muted-foreground": "240 5% 64.9%",
+      "--accent-foreground": "0 0% 98%",
+      "--popover-foreground": "0 0% 98%",
+      "--primary-foreground": "0 0% 98%",
+      "--secondary-foreground": "0 0% 98%",
+      "--destructive-foreground": "0 0% 98%"
+    },
+    "aliases": {
+      "cssVariables": {
+        "--card": "0 0% 100%",
+        "--ring": "206 44.2% 20.4%",
+        "--input": "240 5.9% 90%",
+        "--muted": "240 4.8% 95.9%",
+        "--accent": "240 4.8% 95.9%",
+        "--border": "240 5.9% 90%",
+        "--radius": "0.5rem",
+        "--chart-1": "12 76% 61%",
+        "--chart-2": "173 58% 39%",
+        "--chart-3": "197 37% 24%",
+        "--chart-4": "43 74% 66%",
+        "--chart-5": "27 87% 67%",
+        "--popover": "0 0% 100%",
+        "--primary": "206 44.2% 20.4%",
+        "--secondary": "208 56.2% 52.5%",
+        "--background": "0 0% 100%",
+        "--foreground": "240 10% 3.9%",
+        "--destructive": "0 84.2% 60.2%",
+        "--card-foreground": "240 10% 3.9%",
+        "--muted-foreground": "240 3.8% 46.1%",
+        "--accent-foreground": "240 5.9% 10%",
+        "--popover-foreground": "240 10% 3.9%",
+        "--primary-foreground": "0 0% 98%",
+        "--secondary-foreground": "0 0% 98%",
+        "--destructive-foreground": "0 0% 98%"
+      },
+      "computedAt": "2026-01-05T05:05:00.332Z"
+    }
+  },
+  "css": {
+    "canonical": "  --card: 0 0% 100%;\n  --ring: 206 44.2% 20.4%;\n  --input: 240 5.9% 90%;\n  --muted: 240 4.8% 95.9%;\n  --accent: 240 4.8% 95.9%;\n  --border: 240 5.9% 90%;\n  --radius: 0.5rem;\n  --chart-1: 12 76% 61%;\n  --chart-2: 173 58% 39%;\n  --chart-3: 197 37% 24%;\n  --chart-4: 43 74% 66%;\n  --chart-5: 27 87% 67%;\n  --popover: 0 0% 100%;\n  --primary: 206 44.2% 20.4%;\n  --secondary: 208 56.2% 52.5%;\n  --background: 0 0% 100%;\n  --foreground: 240 10% 3.9%;\n  --destructive: 0 84.2% 60.2%;\n  --card-foreground: 240 10% 3.9%;\n  --muted-foreground: 240 3.8% 46.1%;\n  --accent-foreground: 240 5.9% 10%;\n  --popover-foreground: 240 10% 3.9%;\n  --primary-foreground: 0 0% 98%;\n  --secondary-foreground: 0 0% 98%;\n  --destructive-foreground: 0 0% 98%;",
+    "aliases": "",
+    "combined": "  --card: 0 0% 100%;\n  --ring: 206 44.2% 20.4%;\n  --input: 240 5.9% 90%;\n  --muted: 240 4.8% 95.9%;\n  --accent: 240 4.8% 95.9%;\n  --border: 240 5.9% 90%;\n  --radius: 0.5rem;\n  --chart-1: 12 76% 61%;\n  --chart-2: 173 58% 39%;\n  --chart-3: 197 37% 24%;\n  --chart-4: 43 74% 66%;\n  --chart-5: 27 87% 67%;\n  --popover: 0 0% 100%;\n  --primary: 206 44.2% 20.4%;\n  --secondary: 208 56.2% 52.5%;\n  --background: 0 0% 100%;\n  --foreground: 240 10% 3.9%;\n  --destructive: 0 84.2% 60.2%;\n  --card-foreground: 240 10% 3.9%;\n  --muted-foreground: 240 3.8% 46.1%;\n  --accent-foreground: 240 5.9% 10%;\n  --popover-foreground: 240 10% 3.9%;\n  --primary-foreground: 0 0% 98%;\n  --secondary-foreground: 0 0% 98%;\n  --destructive-foreground: 0 0% 98%;",
+    "sections": {
+      "root": "  --card: 0 0% 100%;\n  --ring: 206 44.2% 20.4%;\n  --input: 240 5.9% 90%;\n  --muted: 240 4.8% 95.9%;\n  --accent: 240 4.8% 95.9%;\n  --border: 240 5.9% 90%;\n  --radius: 0.5rem;\n  --chart-1: 12 76% 61%;\n  --chart-2: 173 58% 39%;\n  --chart-3: 197 37% 24%;\n  --chart-4: 43 74% 66%;\n  --chart-5: 27 87% 67%;\n  --popover: 0 0% 100%;\n  --primary: 206 44.2% 20.4%;\n  --secondary: 208 56.2% 52.5%;\n  --background: 0 0% 100%;\n  --foreground: 240 10% 3.9%;\n  --destructive: 0 84.2% 60.2%;\n  --card-foreground: 240 10% 3.9%;\n  --muted-foreground: 240 3.8% 46.1%;\n  --accent-foreground: 240 5.9% 10%;\n  --popover-foreground: 240 10% 3.9%;\n  --primary-foreground: 0 0% 98%;\n  --secondary-foreground: 0 0% 98%;\n  --destructive-foreground: 0 0% 98%;",
+      "dark": "  --card: 240 10% 3.9%;\n  --ring: 206 44.2% 20.4%;\n  --input: 240 3.7% 15.9%;\n  --muted: 240 3.7% 15.9%;\n  --accent: 240 3.7% 15.9%;\n  --border: 240 3.7% 15.9%;\n  --chart-1: 220 70% 50%;\n  --chart-2: 160 60% 45%;\n  --chart-3: 30 80% 55%;\n  --chart-4: 280 65% 60%;\n  --chart-5: 340 75% 55%;\n  --popover: 240 10% 3.9%;\n  --primary: 206 44.2% 20.4%;\n  --secondary: 208 56.2% 52.5%;\n  --background: 240 10% 3.9%;\n  --foreground: 0 0% 98%;\n  --destructive: 0 62.8% 30.6%;\n  --card-foreground: 0 0% 98%;\n  --muted-foreground: 240 5% 64.9%;\n  --accent-foreground: 0 0% 98%;\n  --popover-foreground: 0 0% 98%;\n  --primary-foreground: 0 0% 98%;\n  --secondary-foreground: 0 0% 98%;\n  --destructive-foreground: 0 0% 98%;",
+      "themeLight": "  color-scheme: light;\n  --card: 0 0% 100%;\n  --ring: 206 44.2% 20.4%;\n  --input: 240 5.9% 90%;\n  --muted: 240 4.8% 95.9%;\n  --accent: 240 4.8% 95.9%;\n  --border: 240 5.9% 90%;\n  --radius: 0.5rem;\n  --chart-1: 12 76% 61%;\n  --chart-2: 173 58% 39%;\n  --chart-3: 197 37% 24%;\n  --chart-4: 43 74% 66%;\n  --chart-5: 27 87% 67%;\n  --popover: 0 0% 100%;\n  --primary: 206 44.2% 20.4%;\n  --secondary: 208 56.2% 52.5%;\n  --background: 0 0% 100%;\n  --foreground: 240 10% 3.9%;\n  --destructive: 0 84.2% 60.2%;\n  --card-foreground: 240 10% 3.9%;\n  --muted-foreground: 240 3.8% 46.1%;\n  --accent-foreground: 240 5.9% 10%;\n  --popover-foreground: 240 10% 3.9%;\n  --primary-foreground: 0 0% 98%;\n  --secondary-foreground: 0 0% 98%;\n  --destructive-foreground: 0 0% 98%;",
+      "themeDark": "  color-scheme: dark;\n  --card: 240 10% 3.9%;\n  --ring: 206 44.2% 20.4%;\n  --input: 240 3.7% 15.9%;\n  --muted: 240 3.7% 15.9%;\n  --accent: 240 3.7% 15.9%;\n  --border: 240 3.7% 15.9%;\n  --chart-1: 220 70% 50%;\n  --chart-2: 160 60% 45%;\n  --chart-3: 30 80% 55%;\n  --chart-4: 280 65% 60%;\n  --chart-5: 340 75% 55%;\n  --popover: 240 10% 3.9%;\n  --primary: 206 44.2% 20.4%;\n  --secondary: 208 56.2% 52.5%;\n  --background: 240 10% 3.9%;\n  --foreground: 0 0% 98%;\n  --destructive: 0 62.8% 30.6%;\n  --card-foreground: 0 0% 98%;\n  --muted-foreground: 240 5% 64.9%;\n  --accent-foreground: 0 0% 98%;\n  --popover-foreground: 0 0% 98%;\n  --primary-foreground: 0 0% 98%;\n  --secondary-foreground: 0 0% 98%;\n  --destructive-foreground: 0 0% 98%;",
+      "themeInverted": "  color-scheme: dark;\n  --card: 240 10% 3.9%;\n  --ring: 206 44.2% 20.4%;\n  --input: 240 3.7% 15.9%;\n  --muted: 240 3.7% 15.9%;\n  --accent: 240 3.7% 15.9%;\n  --border: 240 3.7% 15.9%;\n  --chart-1: 220 70% 50%;\n  --chart-2: 160 60% 45%;\n  --chart-3: 30 80% 55%;\n  --chart-4: 280 65% 60%;\n  --chart-5: 340 75% 55%;\n  --popover: 240 10% 3.9%;\n  --primary: 206 44.2% 20.4%;\n  --secondary: 208 56.2% 52.5%;\n  --background: 240 10% 3.9%;\n  --foreground: 0 0% 98%;\n  --destructive: 0 62.8% 30.6%;\n  --card-foreground: 0 0% 98%;\n  --muted-foreground: 240 5% 64.9%;\n  --accent-foreground: 0 0% 98%;\n  --popover-foreground: 0 0% 98%;\n  --primary-foreground: 0 0% 98%;\n  --secondary-foreground: 0 0% 98%;\n  --destructive-foreground: 0 0% 98%;"
+    }
+  },
+  "aliasMap": {
+    "--card": "0 0% 100%",
+    "--ring": "206 44.2% 20.4%",
+    "--input": "240 5.9% 90%",
+    "--muted": "240 4.8% 95.9%",
+    "--accent": "240 4.8% 95.9%",
+    "--border": "240 5.9% 90%",
+    "--radius": "0.5rem",
+    "--chart-1": "12 76% 61%",
+    "--chart-2": "173 58% 39%",
+    "--chart-3": "197 37% 24%",
+    "--chart-4": "43 74% 66%",
+    "--chart-5": "27 87% 67%",
+    "--popover": "0 0% 100%",
+    "--primary": "206 44.2% 20.4%",
+    "--secondary": "208 56.2% 52.5%",
+    "--background": "0 0% 100%",
+    "--foreground": "240 10% 3.9%",
+    "--destructive": "0 84.2% 60.2%",
+    "--card-foreground": "240 10% 3.9%",
+    "--muted-foreground": "240 3.8% 46.1%",
+    "--accent-foreground": "240 5.9% 10%",
+    "--popover-foreground": "240 10% 3.9%",
+    "--primary-foreground": "0 0% 98%",
+    "--secondary-foreground": "0 0% 98%",
+    "--destructive-foreground": "0 0% 98%"
+  },
+  "diagnostics": [],
+  "fallbackSummary": {}
+}

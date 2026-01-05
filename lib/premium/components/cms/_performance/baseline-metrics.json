@@ -1,0 +1,326 @@
+{
+  "timestamp": "2025-09-03T06:14:21.614Z",
+  "results": [
+    {
+      "name": "navbar",
+      "component": "navbar",
+      "metrics": {
+        "avgRenderTime": 2.3390700000012656,
+        "minRenderTime": 1.5760999999993146,
+        "maxRenderTime": 4.164999999999964,
+        "medianRenderTime": 2.317699999999604,
+        "p95RenderTime": 4.164999999999964,
+        "memoryUsage": 0.11344985961914063,
+        "rerenders": 0
+      },
+      "samples": 10,
+      "passesThreshold": true
+    },
+    {
+      "name": "footer",
+      "component": "footer",
+      "metrics": {
+        "avgRenderTime": 1.026770000000306,
+        "minRenderTime": 0.7923000000009779,
+        "maxRenderTime": 1.547100000003411,
+        "medianRenderTime": 0.9398999999984881,
+        "p95RenderTime": 1.547100000003411,
+        "memoryUsage": 0.5288406372070312,
+        "rerenders": 0
+      },
+      "samples": 10,
+      "passesThreshold": true
+    },
+    {
+      "name": "mobile-menu",
+      "component": "mobile-menu",
+      "metrics": {
+        "avgRenderTime": 0.8505699999998797,
+        "minRenderTime": 0.48470000000179425,
+        "maxRenderTime": 1.4482000000007247,
+        "medianRenderTime": 0.7492000000002008,
+        "p95RenderTime": 1.4482000000007247,
+        "memoryUsage": 0.49658203125,
+        "rerenders": 0
+      },
+      "samples": 10,
+      "passesThreshold": true
+    },
+    {
+      "name": "breadcrumb",
+      "component": "breadcrumb",
+      "metrics": {
+        "avgRenderTime": 1.061859999999615,
+        "minRenderTime": 0.808299999997871,
+        "maxRenderTime": 1.4781999999977415,
+        "medianRenderTime": 1.0627999999996973,
+        "p95RenderTime": 1.4781999999977415,
+        "memoryUsage": -0.07396697998046875,
+        "rerenders": 0
+      },
+      "samples": 10,
+      "passesThreshold": true
+    },
+    {
+      "name": "search-bar",
+      "component": "search-bar",
+      "metrics": {
+        "avgRenderTime": 0.8120400000005248,
+        "minRenderTime": 0.6794999999992797,
+        "maxRenderTime": 0.9970000000012078,
+        "medianRenderTime": 0.7927999999992608,
+        "p95RenderTime": 0.9970000000012078,
+        "memoryUsage": 0.6016098022460937,
+        "rerenders": 0
+      },
+      "samples": 10,
+      "passesThreshold": true
+    },
+    {
+      "name": "hero-banner",
+      "component": "hero-banner",
+      "metrics": {
+        "avgRenderTime": 1.1164999999997236,
+        "minRenderTime": 0.5525999999990745,
+        "maxRenderTime": 1.7533999999996013,
+        "medianRenderTime": 1.0156000000024505,
+        "p95RenderTime": 1.7533999999996013,
+        "memoryUsage": 0.09014511108398438,
+        "rerenders": 0
+      },
+      "samples": 10,
+      "passesThreshold": true
+    },
+    {
+      "name": "hero-split",
+      "component": "hero-split",
+      "metrics": {
+        "avgRenderTime": 0.49445999999989,
+        "minRenderTime": 0.3919999999998254,
+        "maxRenderTime": 0.6483999999982188,
+        "medianRenderTime": 0.485900000003312,
+        "p95RenderTime": 0.6483999999982188,
+        "memoryUsage": 0.482867431640625,
+        "rerenders": 0
+      },
+      "samples": 10,
+      "passesThreshold": true
+    },
+    {
+      "name": "hero-minimal",
+      "component": "hero-minimal",
+      "metrics": {
+        "avgRenderTime": 0.45993999999991503,
+        "minRenderTime": 0.2853000000013708,
+        "maxRenderTime": 0.7330000000001746,
+        "medianRenderTime": 0.4787999999934982,
+        "p95RenderTime": 0.7330000000001746,
+        "memoryUsage": -0.3070465087890625,
+        "rerenders": 0
+      },
+      "samples": 10,
+      "passesThreshold": true
+    },
+    {
+      "name": "hero-video",
+      "component": "hero-video",
+      "metrics": {
+        "avgRenderTime": 0.7799800000013419,
+        "minRenderTime": 0.50130000000172,
+        "maxRenderTime": 1.3096000000023196,
+        "medianRenderTime": 0.754400000003443,
+        "p95RenderTime": 1.3096000000023196,
+        "memoryUsage": 0.49340667724609377,
+        "rerenders": 0
+      },
+      "samples": 10,
+      "passesThreshold": true
+    },
+    {
+      "name": "text-block",
+      "component": "text-block",
+      "metrics": {
+        "avgRenderTime": 1.6316699999995763,
+        "minRenderTime": 0.8768000000000029,
+        "maxRenderTime": 2.6843000000026223,
+        "medianRenderTime": 1.6623000000017782,
+        "p95RenderTime": 2.6843000000026223,
+        "memoryUsage": -0.14323806762695312,
+        "rerenders": 0
+      },
+      "samples": 10,
+      "passesThreshold": true
+    },
+    {
+      "name": "accordion",
+      "component": "accordion",
+      "metrics": {
+        "avgRenderTime": 9.244980000002215,
+        "minRenderTime": 7.044399999993402,
+        "maxRenderTime": 13.66750000000684,
+        "medianRenderTime": 8.68869999999879,
+        "p95RenderTime": 13.66750000000684,
+        "memoryUsage": 0.7535552978515625,
+        "rerenders": 0
+      },
+      "samples": 10,
+      "passesThreshold": true
+    },
+    {
+      "name": "quote-block",
+      "component": "quote-block",
+      "metrics": {
+        "avgRenderTime": 2.337390000000778,
+        "minRenderTime": 1.5949000000018714,
+        "maxRenderTime": 3.361300000000483,
+        "medianRenderTime": 2.5542999999979656,
+        "p95RenderTime": 3.361300000000483,
+        "memoryUsage": 0.044879913330078125,
+        "rerenders": 0
+      },
+      "samples": 10,
+      "passesThreshold": true
+    },
+    {
+      "metrics": {
+        "avgRenderTime": 0.06966000000102213,
+        "minRenderTime": 0.06539999999949941,
+        "maxRenderTime": 0.08430000000589644,
+        "medianRenderTime": 0.06730000000243308,
+        "p95RenderTime": 0.08430000000589644,
+        "memoryUsage": -0.4244270324707031,
+        "rerenders": 0
+      },
+      "samples": 10,
+      "passesThreshold": true
+    },
+    {
+      "name": "contact-info",
+      "component": "contact-info",
+      "metrics": {
+        "avgRenderTime": 0.36601000000009665,
+        "minRenderTime": 0.2958000000035099,
+        "maxRenderTime": 0.5208999999995285,
+        "medianRenderTime": 0.3665000000019063,
+        "p95RenderTime": 0.5208999999995285,
+        "memoryUsage": 0.38703384399414065,
+        "rerenders": 0
+      },
+      "samples": 10,
+      "passesThreshold": true
+    },
+    {
+      "name": "location-map",
+      "component": "location-map",
+      "metrics": {
+        "avgRenderTime": 0.7451500000019223,
+        "minRenderTime": 0.5680000000065775,
+        "maxRenderTime": 1.0507000000034168,
+        "medianRenderTime": 0.6762000000053376,
+        "p95RenderTime": 1.0507000000034168,
+        "memoryUsage": 0.5007331848144532,
+        "rerenders": 0
+      },
+      "samples": 10,
+      "passesThreshold": true
+    },
+    {
+      "name": "timeline",
+      "component": "timeline",
+      "metrics": {
+        "avgRenderTime": 0.732750000001215,
+        "minRenderTime": 0.5313000000041939,
+        "maxRenderTime": 0.9588000000003376,
+        "medianRenderTime": 0.7267000000028929,
+        "p95RenderTime": 0.9588000000003376,
+        "memoryUsage": -0.38822479248046876,
+        "rerenders": 0
+      },
+      "samples": 10,
+      "passesThreshold": true
+    },
+    {
+      "name": "author-bio",
+      "component": "author-bio",
+      "metrics": {
+        "avgRenderTime": 0.9778400000010151,
+        "minRenderTime": 0.7745000000068103,
+        "maxRenderTime": 1.162399999995614,
+        "medianRenderTime": 1.0080999999936466,
+        "p95RenderTime": 1.162399999995614,
+        "memoryUsage": 0.596319580078125,
+        "rerenders": 0
+      },
+      "samples": 10,
+      "passesThreshold": true
+    },
+    {
+      "name": "related-posts",
+      "component": "related-posts",
+      "metrics": {
+        "avgRenderTime": 3.4937900000004447,
+        "minRenderTime": 2.2809999999990396,
+        "maxRenderTime": 4.438199999995049,
+        "medianRenderTime": 3.6389000000090164,
+        "p95RenderTime": 4.438199999995049,
+        "memoryUsage": 0.65430908203125,
+        "rerenders": 0
+      },
+      "samples": 10,
+      "passesThreshold": true
+    },
+    {
+      "name": "pricing-table",
+      "component": "pricing-table",
+      "metrics": {
+        "avgRenderTime": 6.950400000004447,
+        "minRenderTime": 4.762200000010125,
+        "maxRenderTime": 8.89730000002237,
+        "medianRenderTime": 7.958699999993769,
+        "p95RenderTime": 8.89730000002237,
+        "memoryUsage": 0.5617652893066406,
+        "rerenders": 0
+      },
+      "samples": 10,
+      "passesThreshold": true
+    },
+    {
+      "name": "data-table",
+      "component": "data-table",
+      "metrics": {
+        "avgRenderTime": 143.32115000001122,
+        "minRenderTime": 106.34040000001914,
+        "maxRenderTime": 176.23979999999574,
+        "medianRenderTime": 151.07670000007056,
+        "p95RenderTime": 176.23979999999574,
+        "memoryUsage": 4.610456848144532,
+        "rerenders": 0
+      },
+      "samples": 10,
+      "passesThreshold": false
+    },
+    {
+      "name": "chart",
+      "component": "chart",
+      "metrics": {
+        "avgRenderTime": 0.6324200000002748,
+        "minRenderTime": 0.47379999999975553,
+        "maxRenderTime": 0.7807000000011612,
+        "medianRenderTime": 0.6529999999966094,
+        "p95RenderTime": 0.7807000000011612,
+        "memoryUsage": 0.6095184326171875,
+        "rerenders": 0
+      },
+      "samples": 10,
+      "passesThreshold": true
+    }
+  ],
+  "summary": {
+    "total": 21,
+    "passing": 20,
+    "failing": 1,
+    "failingComponents": [
+      "data-table"
+    ]
+  }
+}
